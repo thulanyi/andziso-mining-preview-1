@@ -1,0 +1,51 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e1f1d" />
+      <stop offset="45%" stop-color="#1a2d2c" />
+      <stop offset="100%" stop-color="#0a1110" />
+    </linearGradient>
+    <linearGradient id="mountain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2f4f4f" />
+      <stop offset="100%" stop-color="#13221e" />
+    </linearGradient>
+    <linearGradient id="mine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6a7d7a" />
+      <stop offset="100%" stop-color="#394944" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)" />
+  <circle cx="1280" cy="220" r="82" fill="#f3a93f" opacity="0.18" />
+  <circle cx="1320" cy="220" r="120" fill="#f3a93f" opacity="0.1" />
+
+  <path d="M0 710 L250 530 L410 650 L620 470 L890 690 L1120 430 L1310 610 L1600 390 L1600 1000 L0 1000 Z" fill="url(#mountain)" opacity="0.95" />
+  <path d="M80 760 L370 560 L550 690 L760 500 L1140 760 L1600 500 L1600 1000 L0 1000 Z" fill="#0d1714" opacity="0.8" />
+
+  <rect x="860" y="500" width="180" height="210" rx="14" fill="#536866" />
+  <rect x="900" y="430" width="90" height="80" rx="8" fill="#2f3f3d" />
+  <rect x="900" y="460" width="90" height="12" fill="#7f8f8c" />
+  <rect x="885" y="520" width="120" height="25" rx="6" fill="#f2a93b" />
+  <rect x="900" y="555" width="90" height="120" rx="8" fill="#394b49" />
+  <rect x="930" y="595" width="30" height="90" fill="#2d3e3c" />
+
+  <rect x="625" y="610" width="120" height="70" rx="8" fill="#23312f" />
+  <rect x="645" y="540" width="80" height="85" rx="6" fill="#4f6160" />
+  <rect x="665" y="575" width="40" height="25" fill="#f2a93b" />
+  <rect x="660" y="630" width="50" height="40" fill="#8a9794" />
+
+  <rect x="1220" y="650" width="230" height="110" rx="16" fill="#273734" />
+  <rect x="1245" y="600" width="180" height="70" rx="14" fill="#425b57" />
+  <rect x="1280" y="620" width="110" height="16" fill="#d99b3f" />
+  <rect x="1300" y="625" width="70" height="45" fill="#6b7e7c" />
+
+  <path d="M1000 760 L1160 740 L1180 840 L1000 860 Z" fill="#1b2a26" />
+  <path d="M1030 725 L1080 700 L1110 760 L1060 790 Z" fill="#455e5a" />
+
+  <rect x="260" y="725" width="220" height="90" rx="12" fill="#394b49" opacity="0.95" />
+  <rect x="290" y="675" width="150" height="70" rx="12" fill="#5f7370" />
+  <rect x="330" y="640" width="70" height="45" rx="8" fill="#f2a93b" />
+
+  <path d="M0 835 C220 790, 370 790, 540 840 S920 905, 1160 840 S1460 772, 1600 790 L1600 1000 L0 1000 Z" fill="#0f1b18" opacity="0.95" />
+  <path d="M80 830 C270 780, 530 790, 700 850 S1120 890, 1330 850 S1480 810, 1600 835" stroke="#2d403d" stroke-width="3" fill="none" opacity="0.7" />
+</svg>
